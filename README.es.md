@@ -2,6 +2,16 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md)
 
+## Nuestra filosofía
+
+Compartimos código para que otras personas puedan ejecutarlo, verificar los resultados y seguir desarrollándolo. Queremos la misma libertad al usar modelos. Con los pesos descargables, la comunidad puede seguir ejecutando una versión aunque el proveedor retire su API.
+
+Incluso pedir a un modelo fundacional de pesos cerrados que revise una sola función nos hace depender de un modelo que la comunidad no puede ejecutar por su cuenta. Por eso restringimos la inferencia aunque se desactiven el entrenamiento y los registros.
+
+También hemos decidido boicotear a Anthropic. Esta decisión abarca todos sus modelos, aunque sus pesos se publiquen en el futuro.
+
+## Condiciones principales
+
 Propuesta 1.0 · [Texto de la licencia en inglés](MIT-NC2.txt)
 
 La licencia permite el uso comercial y la publicación del código fuente. Este resumen es orientativo. Las condiciones completas figuran en el texto en inglés.

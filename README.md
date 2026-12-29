@@ -2,6 +2,16 @@
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md)
 
+## Why MIT-NC²
+
+We share code so others can run it, check our results and build on our work. We want the same freedom when we use a model. Downloadable weights let a community keep running a specific version even after the provider retires its API.
+
+That principle also shapes how we use AI tools. Asking a closed-weight foundation model to review a single function still relies on a model the community cannot run independently. That is why the restriction covers inference even when training and logging are disabled.
+
+We also choose to boycott Anthropic. That commitment applies to every Anthropic model, even if its weights become public.
+
+## How the license works
+
 Proposed version 1.0 · [English license template](MIT-NC2.txt)
 
 This custom source-available license permits commercial reuse. It excludes
