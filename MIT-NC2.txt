@@ -1,0 +1,61 @@
+MIT-NC² 1.0 — No Claude, No Closed Models
+SPDX-License-Identifier: LicenseRef-MIT-NC2-1.0
+
+Copyright (c) [year] [copyright holder]
+
+1. Permission
+
+Subject to the conditions below, the copyright holder grants everyone
+except an Excluded Party permission, free of charge, to use, copy, modify,
+merge, publish, distribute, sublicense and sell the materials expressly
+released under these terms (the Work), including for commercial purposes.
+These terms cover protected portions of the Work in copies and adaptations.
+They do not change the licenses of independent third-party materials.
+
+2. Definitions
+
+A Foundation Model is a model trained on broad data for a range of tasks,
+including language, code, vision and multimodal tasks. A version is
+Open Weight if the public can download its complete inference weights
+and the information needed to run it independently of the provider.
+Public access under generally available terms can qualify. API access
+alone, sample weights or a different released version do not qualify.
+Any other Foundation Model version is Closed Weight.
+
+An Excluded Party is Anthropic, PBC, its successors, entities it controls,
+and anyone acting on their behalf in that capacity. An Anthropic Model
+is any model developed, trained, released or operated by an Excluded
+Party in that capacity, including copies and fine-tuned variants.
+
+3. Restrictions
+
+No rights are granted to Excluded Parties. You may not knowingly supply
+the Work to them or act as an intermediary to circumvent these conditions.
+Ordinary public posting alone does not constitute such supply.
+
+You may not use the Work to train, fine-tune, distill, evaluate, benchmark
+or improve a Closed Weight Foundation Model or any Anthropic Model.
+You may not submit the Work to such a model for inference, including via
+prompts, coding assistants, retrieval systems, private deployments or
+third-party services. This applies even if retention and training are off.
+
+The Anthropic exclusion overrides Open Weight status. For other providers,
+assess the exact model version at the time of use. Offering a separate
+closed model does not disqualify an open one. Later publication of weights
+does not authorize earlier uses retroactively.
+
+4. Redistribution and termination
+
+Keep the copyright notice and these terms in all copies or substantial
+portions. Pass these restrictions on for the covered portions in every
+redistribution or sublicense. Violating these conditions terminates your
+permissions without affecting compliant recipients. Nothing here limits
+rights that applicable law does not allow these terms to restrict.
+
+5. Disclaimer
+
+To the fullest extent permitted by law, the Work is supplied as is,
+without express or implied warranties, including merchantability, fitness
+for a particular purpose and noninfringement. The authors and copyright
+holders are not liable for claims, damages or other liability arising
+from the Work or its use, whether in contract, tort or otherwise.
