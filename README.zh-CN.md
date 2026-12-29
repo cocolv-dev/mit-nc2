@@ -1,5 +1,7 @@
 # MIT-NC² · 中文说明
 
+[English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md)
+
 拟议版本 1.0，条款见[英文模板](MIT-NC2.txt)。这是一份允许商业使用的自定义源码可见许可。
 
 - Anthropic 及其受控实体、继承者和代表其行事的主体不获授权。即使未来 Claude 开放权重，也不得用它处理受保护材料。
