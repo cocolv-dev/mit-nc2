@@ -1,5 +1,10 @@
 # MIT-NC² · 日本語
 
+[![License: MIT-NC²](https://img.shields.io/badge/License-MIT--NC%C2%B2-b91c1c)](https://github.com/cocolv-dev/mit-nc2/blob/main/MIT-NC2.txt)
+[![Open weights welcome, except Anthropic models](https://img.shields.io/badge/Open_Weights-Welcome-16803c)](https://github.com/cocolv-dev/mit-nc2/blob/main/MIT-NC2.txt)
+[![Closed-weight foundation models prohibited](https://img.shields.io/badge/Closed_Models-Prohibited-b91c1c)](https://github.com/cocolv-dev/mit-nc2/blob/main/MIT-NC2.txt)
+[![Anthropic models prohibited](https://img.shields.io/badge/Anthropic_Models-Prohibited-b91c1c)](https://github.com/cocolv-dev/mit-nc2/blob/main/MIT-NC2.txt)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **日本語** · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md)
 
 ## 設計理念
@@ -21,3 +26,9 @@
 - 重みが非公開の基盤モデルの学習、評価、推論に対象の著作物を使うことはできません。外部サービスを経由しても、ログを無効にしても同様です。後日の公開に遡及効果はありません。
 
 採用時はテンプレートを LICENSE にコピーし、年、著作権者、適用範囲を明記してください。再配布時も著作権表示と条件を維持してください。
+
+## README 用のライセンスバッジ
+
+```markdown
+[![License: MIT-NC²](https://img.shields.io/badge/License-MIT--NC%C2%B2-b91c1c)](https://github.com/cocolv-dev/mit-nc2/blob/main/MIT-NC2.txt)
+```

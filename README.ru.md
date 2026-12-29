@@ -1,5 +1,10 @@
 # MIT-NC² · Русский
 
+[![License: MIT-NC²](https://img.shields.io/badge/License-MIT--NC%C2%B2-b91c1c)](https://github.com/cocolv-dev/mit-nc2/blob/main/MIT-NC2.txt)
+[![Open weights welcome, except Anthropic models](https://img.shields.io/badge/Open_Weights-Welcome-16803c)](https://github.com/cocolv-dev/mit-nc2/blob/main/MIT-NC2.txt)
+[![Closed-weight foundation models prohibited](https://img.shields.io/badge/Closed_Models-Prohibited-b91c1c)](https://github.com/cocolv-dev/mit-nc2/blob/main/MIT-NC2.txt)
+[![Anthropic models prohibited](https://img.shields.io/badge/Anthropic_Models-Prohibited-b91c1c)](https://github.com/cocolv-dev/mit-nc2/blob/main/MIT-NC2.txt)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · **Русский**
 
 ## Наши принципы
@@ -21,3 +26,9 @@
 - Запрещено использовать материалы для обучения, оценки или инференса базовых моделей с закрытыми весами, в том числе через посредников или без ведения журналов. Публикация весов не имеет обратной силы.
 
 Для применения лицензии скопируйте шаблон в LICENSE, укажите год, правообладателя и перечень материалов. При распространении сохраняйте уведомления и условия.
+
+## Значок лицензии для README
+
+```markdown
+[![License: MIT-NC²](https://img.shields.io/badge/License-MIT--NC%C2%B2-b91c1c)](https://github.com/cocolv-dev/mit-nc2/blob/main/MIT-NC2.txt)
+```
